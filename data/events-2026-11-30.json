@@ -1,0 +1,483 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T07:48:01.170428+08:00",
+ "overview": "广州车展期间，多家车企高管通过访谈释放战略信号：MG宣布2027年起在中国大陆停产燃油车，极狐坚持换电路线，大众安徽定位年轻纯电新势力，长安提出2030年海外销量目标，宝马强调安全品质底线，电动化与出海成为主线。",
+ "events": [
+  {
+   "id": "9797b44fe4",
+   "title": "吴湛然：预计年底捷途汽车达成全球销量270万辆",
+   "url": "https://auto.sina.com.cn/news/2026-11-28/detail-inkaifyu7097164.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-11-28T22:15:52+08:00",
+   "fetched_at": "2026-11-29T07:43:45+08:00",
+   "summary_raw": "11 月 27 日，2026广州国际汽车展览会正式开幕，本次车展展览规模达22万平方米，展车共1106台，新能源车达707台，首发新车115台。本次车展以 “新科技・新生活” 为主题，集中呈现汽车产业电动化、智能化转型成果与全产业链创新生态，智能座舱、高阶智驾、前沿三电技术成为核心看点。 基于此，新浪汽车特邀各大车企及汽车供应链品牌核心高管莅临新浪汽车高端访谈间，共话智能电动时代的产品突破、市场竞争以及对于产业年度收官的思考。",
+   "cover": "",
+   "tags": [
+    "销量",
+    "出海"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-11-28/detail-inkaifyu7097164.shtml",
+     "title": "吴湛然：预计年底捷途汽车达成全球销量270万辆",
+     "published_at": "2026-11-28T22:15:52+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "在2026广州车展访谈中，捷途汽车相关负责人吴湛然表示，预计年底捷途汽车达成全球销量270万辆。本届车展以“新科技·新生活”为主题，智能座舱、高阶智驾、前沿三电技术成为核心看点。",
+   "comment": "全球累计销量节点将至，捷途需证明海外增量可持续。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-11-28T22:15:52+08:00",
+   "fetched_at_iso": "2026-11-29T07:43:45+08:00"
+  },
+  {
+   "id": "01f641175d",
+   "title": "杨龙：埃安重回巅峰 C端销量占比已达81%",
+   "url": "https://auto.sina.com.cn/news/2026-11-28/detail-inkahvky7277939.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-11-28T19:32:33+08:00",
+   "fetched_at": "2026-11-29T07:43:45+08:00",
+   "summary_raw": "11月27日，2026广州国际汽车展览会正式开幕，本次车展展览规模达22万平方米，展车共1106台，新能源车达707台，首发新车115台。本次车展以“新科技·新生活”为主题，集中呈现汽车产业电动化、智能化转型成果与全产业链创新生态，智能座舱、高阶智驾、前沿三电技术成为核心看点。 基于此，新浪汽车特邀各大车企及汽车供应链品牌核心高管莅临新浪汽车高端访谈间，共话智能电动时代的产品突破、市场竞争以及对于产业年度收官的思考。 在访谈中，广汽集团昊铂埃安BU副总裁杨龙介绍了埃安今年的结构性变化与昊铂的品牌焕新。",
+   "cover": "",
+   "tags": [
+    "销量",
+    "新能源"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-11-28/detail-inkahvky7277939.shtml",
+     "title": "杨龙：埃安重回巅峰 C端销量占比已达81%",
+     "published_at": "2026-11-28T19:32:33+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "广汽集团昊铂埃安BU副总裁杨龙在访谈中介绍，埃安今年发生结构性变化，C端销量占比已达81%，实现“重回巅峰”，同时昊铂品牌进行焕新。",
+   "comment": "C端占比回升说明埃安正摆脱对B端依赖，结构更健康。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-11-28T19:32:33+08:00",
+   "fetched_at_iso": "2026-11-29T07:43:45+08:00"
+  },
+  {
+   "id": "b7784829a2",
+   "title": "张宇：2027年起在中国大陆停产燃油车 新能源渗透率已达97%",
+   "url": "https://auto.sina.com.cn/news/2026-11-28/detail-inkahvme4837715.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-11-28T19:00:10+08:00",
+   "fetched_at": "2026-11-29T07:43:45+08:00",
+   "summary_raw": "11月27日，2026广州国际汽车展览会正式开幕，本次车展展览规模达22万平方米，展车共1106台，新能源车达707台，首发新车115台。本次车展以“新科技·新生活”为主题，集中呈现汽车产业电动化、智能化转型成果与全产业链创新生态，智能座舱、高阶智驾、前沿三电技术成为核心看点。 基于此，新浪汽车特邀各大车企及汽车供应链品牌核心高管莅临新浪汽车高端访谈间，共话智能电动时代的产品突破、市场竞争以及对于产业年度收官的思考。 在访谈中，上汽乘用车MG品牌及市场总监张宇用三个“一”概括了本届车展的参展内容：一套完整的新能源产品矩阵、一份超出预期的成绩单，以及一项停产燃油车的官宣。",
+   "cover": "",
+   "tags": [
+    "新能源",
+    "新车"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-11-28/detail-inkahvme4837715.shtml",
+     "title": "张宇：2027年起在中国大陆停产燃油车 新能源渗透率已达97%",
+     "published_at": "2026-11-28T19:00:10+08:00"
+    },
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-11-28/detail-inkahvme9295024.shtml",
+     "title": "翁仁杰：家越07交付20天破万 纯电版正式上市",
+     "published_at": "2026-11-28T19:21:30+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "2026广州国际汽车展览会开幕，展车1106台，新能源车707台，首发新车115台。上汽乘用车MG品牌及市场总监张宇在访谈中用三个“一”概括参展内容：一套完整的新能源产品矩阵、一份超出预期的成绩单，以及一项停产燃油车的官宣。",
+   "comment": "MG率先明确燃油车停售时间表，传统品牌电动化转型进入倒计时。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-11-28T19:00:10+08:00",
+   "fetched_at_iso": "2026-11-29T07:43:45+08:00"
+  },
+  {
+   "id": "2d34c117ae",
+   "title": "赵春艳：安全是品牌的底线 长安2030年海外销量目标200万辆",
+   "url": "https://auto.sina.com.cn/news/2026-11-28/detail-inkahvme4834180.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-11-28T18:51:45+08:00",
+   "fetched_at": "2026-11-29T07:43:45+08:00",
+   "summary_raw": "",
+   "cover": "",
+   "tags": [
+    "出海"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-11-28/detail-inkahvme4834180.shtml",
+     "title": "赵春艳：安全是品牌的底线 长安2030年海外销量目标200万辆",
+     "published_at": "2026-11-28T18:51:45+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "长安汽车高管赵春艳在访谈中表示，安全是品牌的底线，并提及长安2030年海外销量目标为200万辆。",
+   "comment": "海外销量目标彰显长安出海野心，安全底线成品牌竞争新焦点。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-11-28T18:51:45+08:00",
+   "fetched_at_iso": "2026-11-29T07:43:45+08:00"
+  },
+  {
+   "id": "04a68f383c",
+   "title": "刘展术：大众安徽要做年轻时尚的纯电新势力",
+   "url": "https://auto.sina.com.cn/news/2026-11-29/detail-inkakykm0516669.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-11-29T17:29:49+08:00",
+   "fetched_at": "2026-11-30T07:48:01+08:00",
+   "summary_raw": "11 月 27 日，2026广州国际汽车展览会正式开幕，本次车展展览规模达22万平方米，展车共1106台，新能源车达707台，首发新车115台。本次车展以 “新科技・新生活” 为主题，集中呈现汽车产业电动化、智能化转型成果与全产业链创新生态，智能座舱、高阶智驾、前沿三电技术成为核心看点。 基于此，新浪汽车特邀各大车企及汽车供应链品牌核心高管莅临新浪汽车高端访谈间，共话智能电动时代的产品突破、市场竞争以及对于产业年度收官的思考。",
+   "cover": "",
+   "tags": [
+    "新能源",
+    "新车"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-11-29/detail-inkakykm0516669.shtml",
+     "title": "刘展术：大众安徽要做年轻时尚的纯电新势力",
+     "published_at": "2026-11-29T17:29:49+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "2026广州国际汽车展览会开幕，展车1106台，新能源车707台，首发新车115台。大众安徽高管刘展术在访谈中表示，大众安徽要做年轻时尚的纯电新势力。",
+   "comment": "大众安徽以新势力姿态切入纯电市场，合资品牌转型路径再添样本。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-11-29T17:29:49+08:00",
+   "fetched_at_iso": "2026-11-30T07:48:01+08:00"
+  },
+  {
+   "id": "7eacd4b6c0",
+   "title": "刘苗苗：换电优势在于多快好省 极狐将持续拥抱换电",
+   "url": "https://auto.sina.com.cn/news/2026-11-29/detail-inkakuam3766708.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-11-29T14:29:25+08:00",
+   "fetched_at": "2026-11-30T07:48:01+08:00",
+   "summary_raw": "11 月 27 日，2026广州国际汽车展览会正式开幕，本次车展展览规模达22万平方米，展车共1106台，新能源车达707台，首发新车115台。本次车展以 “新科技・新生活” 为主题，集中呈现汽车产业电动化、智能化转型成果与全产业链创新生态，智能座舱、高阶智驾、前沿三电技术成为核心看点。 基于此，新浪汽车特邀各大车企及汽车供应链品牌核心高管莅临新浪汽车高端访谈间，共话智能电动时代的产品突破、市场竞争以及对于产业年度收官的思考。 在访谈中， 北汽新能源 销售公司副总经理刘苗苗介绍了 极狐 今年的市场表现。",
+   "cover": "",
+   "tags": [
+    "新能源",
+    "电池"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-11-29/detail-inkakuam3766708.shtml",
+     "title": "刘苗苗：换电优势在于多快好省 极狐将持续拥抱换电",
+     "published_at": "2026-11-29T14:29:25+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "2026广州国际汽车展览会开幕，展车1106台，新能源车707台，首发新车115台。北汽新能源销售公司副总经理刘苗苗在访谈中介绍极狐今年市场表现，并表示换电优势在于多快好省，极狐将持续拥抱换电。",
+   "comment": "极狐坚持换电路线，补能体系差异化或成其市场竞争关键抓手。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-11-29T14:29:25+08:00",
+   "fetched_at_iso": "2026-11-30T07:48:01+08:00"
+  },
+  {
+   "id": "5e76fb5401",
+   "title": "陈小飞：smart把小车造好 比造好大车更难",
+   "url": "https://auto.sina.com.cn/news/2026-11-28/detail-inkahkvc0573820.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-11-28T22:22:55+08:00",
+   "fetched_at": "2026-11-29T07:43:45+08:00",
+   "summary_raw": "mart中国营销公司副总经理陈小飞表示，造小车面临的困难和挑战跟大车是不一样的：大车有足够的空间堆料、堆配置，成本空间相对来说更大",
+   "cover": "",
+   "tags": [
+    "技术"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-11-28/detail-inkahkvc0573820.shtml",
+     "title": "陈小飞：smart把小车造好 比造好大车更难",
+     "published_at": "2026-11-28T22:22:55+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "smart中国营销公司副总经理陈小飞表示，造小车面临的困难和挑战与大车不同：大车有足够空间堆料、堆配置，成本空间相对更大，因此把小车造好比造好大车更难。",
+   "comment": "小车精品化考验成本与体验平衡，smart需守住差异化。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-11-28T22:22:55+08:00",
+   "fetched_at_iso": "2026-11-29T07:43:45+08:00"
+  },
+  {
+   "id": "c53c6b5aa4",
+   "title": "李万鹏：用不同动力满足多元化需求 把选择权交给用户",
+   "url": "https://auto.sina.com.cn/news/hy/2026-11-28/detail-inkaifyu7100653.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-11-28T22:23:02+08:00",
+   "fetched_at": "2026-11-29T07:43:45+08:00",
+   "summary_raw": "在访谈中，魏牌高山商品总监李万鹏表示，魏牌希望用不同的动力满足多元化的用户需求，把选择权交给用户，而不是强加某一种动力技术路线，让",
+   "cover": "",
+   "tags": [
+    "技术",
+    "新能源"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/hy/2026-11-28/detail-inkaifyu7100653.shtml",
+     "title": "李万鹏：用不同动力满足多元化需求 把选择权交给用户",
+     "published_at": "2026-11-28T22:23:02+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "魏牌高山商品总监李万鹏在访谈中表示，魏牌希望用不同动力满足多元化用户需求，把选择权交给用户，而不是强加某一种动力技术路线。",
+   "comment": "多动力路线并行，反映魏牌对用户需求分层的务实判断。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-11-28T22:23:02+08:00",
+   "fetched_at_iso": "2026-11-29T07:43:45+08:00"
+  },
+  {
+   "id": "afb05eb725",
+   "title": "方媛：安全和品质是宝马不会妥协的造车底线",
+   "url": "https://auto.sina.com.cn/news/2026-11-28/detail-inkahvky7253215.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-11-28T18:39:03+08:00",
+   "fetched_at": "2026-11-29T07:43:45+08:00",
+   "summary_raw": "",
+   "cover": "",
+   "tags": [
+    "技术"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-11-28/detail-inkahvky7253215.shtml",
+     "title": "方媛：安全和品质是宝马不会妥协的造车底线",
+     "published_at": "2026-11-28T18:39:03+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "宝马高管方媛在访谈中表示，安全和品质是宝马不会妥协的造车底线。",
+   "comment": "宝马重申安全品质底线，在智电时代强化品牌信任资产。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-11-28T18:39:03+08:00",
+   "fetched_at_iso": "2026-11-29T07:43:45+08:00"
+  },
+  {
+   "id": "6d52942106",
+   "title": "孙豪：合资品牌不做速成车",
+   "url": "https://auto.sina.com.cn/news/2026-11-28/detail-inkahvky7225523.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-11-28T17:48:12+08:00",
+   "fetched_at": "2026-11-29T07:43:45+08:00",
+   "summary_raw": "",
+   "cover": "",
+   "tags": [
+    "技术"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-11-28/detail-inkahvky7225523.shtml",
+     "title": "孙豪：合资品牌不做速成车",
+     "published_at": "2026-11-28T17:48:12+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "在访谈中，有合资品牌负责人孙豪表示，合资品牌不做速成车。",
+   "comment": "“不做速成车”是合资对快节奏竞争的一种防守姿态。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-11-28T17:48:12+08:00",
+   "fetched_at_iso": "2026-11-29T07:43:45+08:00"
+  },
+  {
+   "id": "875158cbed",
+   "title": "雷宏录：艾尼氪是全球品质+中国智慧的结晶",
+   "url": "https://auto.sina.com.cn/news/hy/2026-11-28/detail-inkahrch4924210.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-11-28T17:23:49+08:00",
+   "fetched_at": "2026-11-29T07:43:45+08:00",
+   "summary_raw": "在访谈中，北京现代市场公关部部长雷宏录表示，艾尼氪品牌引入中国并非简单的品牌导入，而是通过本土化开发，将品牌的全球品质与中国智能",
+   "cover": "",
+   "tags": [
+    "新能源",
+    "技术"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/hy/2026-11-28/detail-inkahrch4924210.shtml",
+     "title": "雷宏录：艾尼氪是全球品质+中国智慧的结晶",
+     "published_at": "2026-11-28T17:23:49+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "北京现代市场公关部部长雷宏录在访谈中表示，艾尼氪品牌引入中国并非简单品牌导入，而是通过本土化开发，将全球品质与中国智能相结合。",
+   "comment": "本土化开发决定艾尼氪能否在中国市场站稳脚跟。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-11-28T17:23:49+08:00",
+   "fetched_at_iso": "2026-11-29T07:43:45+08:00"
+  },
+  {
+   "id": "2a654bac17",
+   "title": "马智欣：能在中国竞争就有能力在全球竞争",
+   "url": "https://auto.sina.com.cn/news/2026-11-28/detail-inkahraz0560552.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-11-28T17:14:14+08:00",
+   "fetched_at": "2026-11-29T07:43:45+08:00",
+   "summary_raw": "",
+   "cover": "",
+   "tags": [
+    "出海"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-11-28/detail-inkahraz0560552.shtml",
+     "title": "马智欣：能在中国竞争就有能力在全球竞争",
+     "published_at": "2026-11-28T17:14:14+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "马智欣在访谈中表示，能在中国竞争就有能力在全球竞争。",
+   "comment": "中国市场的竞争强度正被视作全球竞争力的试金石。",
+   "summary_kind": "ai",
+   "summary_dup": true,
+   "published_at_iso": "2026-11-28T17:14:14+08:00",
+   "fetched_at_iso": "2026-11-29T07:43:45+08:00"
+  },
+  {
+   "id": "22664ae390",
+   "title": "苏骏：2027年车市将进入残酷竞争 车企要靠体验与体系溢价活下去",
+   "url": "https://auto.sina.com.cn/news/2026-11-28/detail-inkahraz0530908.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-11-28T16:19:14+08:00",
+   "fetched_at": "2026-11-29T07:43:45+08:00",
+   "summary_raw": "",
+   "cover": "",
+   "tags": [
+    "价格"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-11-28/detail-inkahraz0530908.shtml",
+     "title": "苏骏：2027年车市将进入残酷竞争 车企要靠体验与体系溢价活下去",
+     "published_at": "2026-11-28T16:19:14+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "苏骏在访谈中表示，2027年车市将进入残酷竞争，车企要靠体验与体系溢价活下去。",
+   "comment": "价格战之后，体系能力与体验溢价成为生存关键。",
+   "summary_kind": "ai",
+   "summary_dup": true,
+   "published_at_iso": "2026-11-28T16:19:14+08:00",
+   "fetched_at_iso": "2026-11-29T07:43:45+08:00"
+  },
+  {
+   "id": "75dbc9d96c",
+   "title": "邵明峰：品牌向上靠体系能力 安全是最大的豪华",
+   "url": "https://auto.sina.com.cn/news/2026-11-28/detail-inkahrca7279951.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-11-28T15:31:52+08:00",
+   "fetched_at": "2026-11-29T07:43:45+08:00",
+   "summary_raw": "",
+   "cover": "",
+   "tags": [
+    "技术"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-11-28/detail-inkahrca7279951.shtml",
+     "title": "邵明峰：品牌向上靠体系能力 安全是最大的豪华",
+     "published_at": "2026-11-28T15:31:52+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "邵明峰在访谈中表示，品牌向上靠体系能力，安全是最大的豪华。",
+   "comment": "品牌向上不能只靠配置堆砌，体系能力才是根基。",
+   "summary_kind": "ai",
+   "summary_dup": true,
+   "published_at_iso": "2026-11-28T15:31:52+08:00",
+   "fetched_at_iso": "2026-11-29T07:43:45+08:00"
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "d1ev",
+   "label": "第一电动网",
+   "status": "error",
+   "count": 0,
+   "error": "RuntimeError: 第一电动网所有栏目都抓取失败：/news: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/shichang: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/shichang'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/qiye: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/qiye'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/wangzhan/wangzhan/pipeline/fetch.py\", line 31, in run\n    raw = module.fetch(limit=30) or []\n          ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/wangzhan/wangzhan/sources/d1ev.py\", line 98, in fetch\n    raise RuntimeError(\"第一电动网所有栏目都抓取失败：\" + \"; \".join(errors[:3]))\nRuntimeError: 第一电动网所有栏目都抓取失败：/news: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/shichang: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/shichang'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/qiye: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/qiye'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n"
+  },
+  {
+   "source_id": "sina",
+   "label": "新浪汽车",
+   "status": "ok",
+   "count": 15,
+   "error": ""
+  },
+  {
+   "source_id": "cada",
+   "label": "中国汽车流通协会",
+   "status": "ok",
+   "count": 30,
+   "error": ""
+  }
+ ],
+ "stats": {
+  "events": 14,
+  "multi_source": 0,
+  "llm": true
+ }
+}
