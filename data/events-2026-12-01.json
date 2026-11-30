@@ -1,0 +1,131 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T07:58:40.992132+08:00",
+ "overview": "中国汽车流通协会发布11月经销商库存预警指数68.2%，同比、环比双升且高于荣枯线，反映乘用车终端需求偏弱、客流不足、成交承压。",
+ "events": [
+  {
+   "id": "3195d86bd8",
+   "title": "2026年11月汽车经销商库存预警指数为68.2%",
+   "url": "https://www.cada.cn/Data/info_85_10602.html",
+   "source": "中国汽车流通协会",
+   "sources": [
+    "中国汽车流通协会"
+   ],
+   "published_at": "2026-11-30T16:53:47+08:00",
+   "fetched_at": "2026-12-01T07:58:40+08:00",
+   "summary_raw": "2026年11月30日，中国汽车流通协会发布的最新一期“汽车经销商库存预警指数调查”VIA（Vehicle Inventory Alert Index）显示，2026年11月汽车经销商库存预警指数为68.2%，同比上升12.6个百分点，环比上升6.0个百分点，库存预警指数位于荣枯线之上。 11月乘用车市场延续低迷态势，终端需求偏弱，门店进店客流不足，消费者购车决策周期延长，成交转化持续承压。",
+   "cover": "",
+   "tags": [
+    "销量"
+   ],
+   "links": [
+    {
+     "source": "中国汽车流通协会",
+     "url": "https://www.cada.cn/Data/info_85_10602.html",
+     "title": "2026年11月汽车经销商库存预警指数为68.2%",
+     "published_at": "2026-11-30T16:53:47+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "中国汽车流通协会11月30日发布调查显示，2026年11月汽车经销商库存预警指数为68.2%，同比上升12.6个百分点，环比上升6.0个百分点，位于荣枯线之上。11月乘用车市场延续低迷，终端需求偏弱，门店进店客流不足…",
+   "comment": "库存预警双升且高于荣枯线，经销商经营压力与终端需求疲弱值得关注。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-11-30T16:53:47+08:00",
+   "fetched_at_iso": "2026-12-01T07:58:40+08:00"
+  },
+  {
+   "id": "04a68f383c",
+   "title": "刘展术：大众安徽要做年轻时尚的纯电新势力",
+   "url": "https://auto.sina.com.cn/news/2026-11-29/detail-inkakykm0516669.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-11-29T17:29:49+08:00",
+   "fetched_at": "2026-11-30T07:48:01+08:00",
+   "summary_raw": "11 月 27 日，2026广州国际汽车展览会正式开幕，本次车展展览规模达22万平方米，展车共1106台，新能源车达707台，首发新车115台。本次车展以 “新科技・新生活” 为主题，集中呈现汽车产业电动化、智能化转型成果与全产业链创新生态，智能座舱、高阶智驾、前沿三电技术成为核心看点。 基于此，新浪汽车特邀各大车企及汽车供应链品牌核心高管莅临新浪汽车高端访谈间，共话智能电动时代的产品突破、市场竞争以及对于产业年度收官的思考。",
+   "cover": "",
+   "tags": [
+    "新能源",
+    "新车"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-11-29/detail-inkakykm0516669.shtml",
+     "title": "刘展术：大众安徽要做年轻时尚的纯电新势力",
+     "published_at": "2026-11-29T17:29:49+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "2026广州国际汽车展览会开幕，展车1106台，新能源车707台，首发新车115台。大众安徽高管刘展术在访谈中表示，大众安徽要做年轻时尚的纯电新势力。",
+   "comment": "大众安徽以新势力姿态切入纯电市场，合资品牌转型路径再添样本。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-11-29T17:29:49+08:00",
+   "fetched_at_iso": "2026-11-30T07:48:01+08:00"
+  },
+  {
+   "id": "7eacd4b6c0",
+   "title": "刘苗苗：换电优势在于多快好省 极狐将持续拥抱换电",
+   "url": "https://auto.sina.com.cn/news/2026-11-29/detail-inkakuam3766708.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-11-29T14:29:25+08:00",
+   "fetched_at": "2026-11-30T07:48:01+08:00",
+   "summary_raw": "11 月 27 日，2026广州国际汽车展览会正式开幕，本次车展展览规模达22万平方米，展车共1106台，新能源车达707台，首发新车115台。本次车展以 “新科技・新生活” 为主题，集中呈现汽车产业电动化、智能化转型成果与全产业链创新生态，智能座舱、高阶智驾、前沿三电技术成为核心看点。 基于此，新浪汽车特邀各大车企及汽车供应链品牌核心高管莅临新浪汽车高端访谈间，共话智能电动时代的产品突破、市场竞争以及对于产业年度收官的思考。 在访谈中， 北汽新能源 销售公司副总经理刘苗苗介绍了 极狐 今年的市场表现。",
+   "cover": "",
+   "tags": [
+    "新能源",
+    "电池"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-11-29/detail-inkakuam3766708.shtml",
+     "title": "刘苗苗：换电优势在于多快好省 极狐将持续拥抱换电",
+     "published_at": "2026-11-29T14:29:25+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "2026广州国际汽车展览会开幕，展车1106台，新能源车707台，首发新车115台。北汽新能源销售公司副总经理刘苗苗在访谈中介绍极狐今年市场表现，并表示换电优势在于多快好省，极狐将持续拥抱换电。",
+   "comment": "极狐坚持换电路线，补能体系差异化或成其市场竞争关键抓手。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-11-29T14:29:25+08:00",
+   "fetched_at_iso": "2026-11-30T07:48:01+08:00"
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "d1ev",
+   "label": "第一电动网",
+   "status": "error",
+   "count": 0,
+   "error": "RuntimeError: 第一电动网所有栏目都抓取失败：/news: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/shichang: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/shichang'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/qiye: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/qiye'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/wangzhan/wangzhan/pipeline/fetch.py\", line 31, in run\n    raw = module.fetch(limit=30) or []\n          ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/wangzhan/wangzhan/sources/d1ev.py\", line 98, in fetch\n    raise RuntimeError(\"第一电动网所有栏目都抓取失败：\" + \"; \".join(errors[:3]))\nRuntimeError: 第一电动网所有栏目都抓取失败：/news: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/shichang: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/shichang'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/qiye: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/qiye'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n"
+  },
+  {
+   "source_id": "sina",
+   "label": "新浪汽车",
+   "status": "ok",
+   "count": 15,
+   "error": ""
+  },
+  {
+   "source_id": "cada",
+   "label": "中国汽车流通协会",
+   "status": "ok",
+   "count": 30,
+   "error": ""
+  }
+ ],
+ "stats": {
+  "events": 3,
+  "multi_source": 0,
+  "llm": true
+ }
+}
