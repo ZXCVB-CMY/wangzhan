@@ -1,0 +1,510 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T09:01:45.322402+08:00",
+ "overview": "11月销量数据密集出炉，长安、捷途、长城、奇瑞等自主品牌海外与新能源增长强劲，奇瑞新能源累销超110万；但广州车展显露行业利润压力，豪华品牌缺席、新势力收敛，规模与声量出现错位。",
+ "events": [
+  {
+   "id": "51e5f889d4",
+   "title": "长安汽车11月销量24.22万辆 海外销量连续10个月同比大幅增长",
+   "url": "https://auto.sina.com.cn/news/2026-12-02/detail-inkatexq9602295.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-02T10:24:33+08:00",
+   "fetched_at": "2026-12-03T09:01:45+08:00",
+   "summary_raw": "日前，长安汽车公布最新销量数据，长安汽车11月销量为24.22万辆，海外11月销量9.34万辆，同比增长68.2%，新能源车型11月销量14.48万辆，同比增长14.8%。同时海外销量已经连续10个月同比大幅增长。 品牌方面，长安启源11月销量63853辆，长安启源Q06车型11月销量10398辆，连续两个月销量破万； 深蓝汽车11月销量30088辆，连续三个月月销过3万； 阿维塔品牌11月交付7137辆，阿维塔07L Max纯电版大定突破10000辆； 长安汽车11月交付新车43800辆；长安凯程11月销量19400辆，新能源环比增长28.7%。",
+   "cover": "",
+   "tags": [
+    "销量",
+    "出海",
+    "新能源"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-12-02/detail-inkatexq9602295.shtml",
+     "title": "长安汽车11月销量24.22万辆 海外销量连续10个月同比大幅增长",
+     "published_at": "2026-12-02T10:24:33+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "长安汽车11月销量24.22万辆，海外销量9.34万辆同比增长68.2%，新能源销量14.48万辆同比增长14.8%，海外连续10个月同比大幅增长。品牌方面，长安启源销量63853辆，深蓝汽车30088辆，阿维塔交付7137辆…",
+   "comment": "海外与新能源双线高增，子品牌矩阵渐成规模效应。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-02T10:24:33+08:00",
+   "fetched_at_iso": "2026-12-03T09:01:45+08:00"
+  },
+  {
+   "id": "91b4ced09a",
+   "title": "捷途汽车11月销售新车56829辆 全球累计销量超268万辆",
+   "url": "https://auto.sina.com.cn/news/2026-12-02/detail-inkasyrs9727097.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-02T10:16:31+08:00",
+   "fetched_at": "2026-12-03T09:01:45+08:00",
+   "summary_raw": "日前， 捷途 汽车公布最新销量数据，11月捷途品牌销售新车56829辆，1-11月捷途新能源增速超行业6倍，方盒子车型全球累计销量超87万辆，连续33个月单月销量过万。新能源车型同比增长超82%，并且成为最快达成累销268万辆的中国汽车品牌。 更多汽车资讯，涨知识赢好礼扫描二维码关注（auto_sina） Copyright ©1996-2026 SINA Corporation *底价将以短信的形式发送到您的手机，个人信息不会泄露给第三方 *订阅信息将以短信的形式发送到您的手机，个人信息不会泄露给第三方",
+   "cover": "",
+   "tags": [
+    "销量",
+    "新能源"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-12-02/detail-inkasyrs9727097.shtml",
+     "title": "捷途汽车11月销售新车56829辆 全球累计销量超268万辆",
+     "published_at": "2026-12-02T10:16:31+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "捷途汽车11月销售新车56829辆，1-11月新能源增速超行业6倍，方盒子车型全球累计销量超87万辆，连续33个月单月销量过万。新能源车型同比增长超82%，并成为最快达成累销268万辆的中国汽车品牌。",
+   "comment": "方盒子品类与新能源快增，助捷途刷新累销速度纪录。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-02T10:16:31+08:00",
+   "fetched_at_iso": "2026-12-03T09:01:45+08:00"
+  },
+  {
+   "id": "fbc401c698",
+   "title": "吉利汽车11月销量超31万辆 创单月历史新高",
+   "url": "https://auto.sina.com.cn/news/2026-12-01/detail-inkarswe9721415.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-01T19:29:12+08:00",
+   "fetched_at": "2026-12-02T08:42:33+08:00",
+   "summary_raw": "吉利汽车 11 月销量 312237 辆，创单月历史新高，实现连续 9 个月同环比双增长。其中新能源销量 220992 辆，同比增长 18%、环比增长 3%",
+   "cover": "",
+   "tags": [
+    "销量",
+    "新能源"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-12-01/detail-inkarswe9721415.shtml",
+     "title": "吉利汽车11月销量超31万辆 创单月历史新高",
+     "published_at": "2026-12-01T19:29:12+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "吉利汽车11月销量312237辆，创单月历史新高，连续9个月同环比双增长。其中新能源销量220992辆，同比增长18%，环比增长3%。",
+   "comment": "新能源占比超七成，吉利转型节奏在传统车企中领先。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-01T19:29:12+08:00",
+   "fetched_at_iso": "2026-12-02T08:42:33+08:00"
+  },
+  {
+   "id": "b74f899421",
+   "title": "小米汽车11月交付新车超50000台 连续两个月破5万",
+   "url": "https://auto.sina.com.cn/news/2026-12-01/detail-inkarswe9704163.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-01T19:05:58+08:00",
+   "fetched_at": "2026-12-02T08:42:33+08:00",
+   "summary_raw": "12月1日，小米汽车官方与雷军同步公布，2026年11月交付量超过50000台，连续第二个月破5万，并感谢车主信任",
+   "cover": "",
+   "tags": [
+    "销量"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-12-01/detail-inkarswe9704163.shtml",
+     "title": "小米汽车11月交付新车超50000台 连续两个月破5万",
+     "published_at": "2026-12-01T19:05:58+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "12月1日，小米汽车官方与雷军同步公布，2026年11月交付量超过50000台，连续第二个月破5万，并感谢车主信任。",
+   "comment": "连续两月破5万，小米产能爬坡后交付趋于稳定。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-01T19:05:58+08:00",
+   "fetched_at_iso": "2026-12-02T08:42:33+08:00"
+  },
+  {
+   "id": "e26d441b60",
+   "title": "极氪公布最新交付成绩：1-11月交付超35万辆 已完成百万辆下线",
+   "url": "https://auto.sina.com.cn/news/2026-12-01/detail-inkarhhi2943514.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-01T14:36:11+08:00",
+   "fetched_at": "2026-12-02T08:42:33+08:00",
+   "summary_raw": "",
+   "cover": "",
+   "tags": [
+    "销量"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-12-01/detail-inkarhhi2943514.shtml",
+     "title": "极氪公布最新交付成绩：1-11月交付超35万辆 已完成百万辆下线",
+     "published_at": "2026-12-01T14:36:11+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "极氪公布最新交付成绩：1-11月交付超35万辆，并已完成百万辆下线。",
+   "comment": "累销百万下线，极氪规模化进程进入新阶段。",
+   "summary_kind": "ai",
+   "summary_dup": true,
+   "published_at_iso": "2026-12-01T14:36:11+08:00",
+   "fetched_at_iso": "2026-12-02T08:42:33+08:00"
+  },
+  {
+   "id": "b994bef694",
+   "title": "理想汽车11月交付45250辆 26款理想i6首月交付突破20000辆",
+   "url": "https://auto.sina.com.cn/news/hy/2026-12-01/detail-inkarhhk9711077.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-01T14:24:59+08:00",
+   "fetched_at": "2026-12-02T08:42:33+08:00",
+   "summary_raw": "理想汽车2026年11月交付45，250辆，历史累计交付1，907，926辆。11月，新一代理想MEGA交付继续超3000台，创月交付历史新高。11月，2026款理想i6",
+   "cover": "",
+   "tags": [
+    "销量"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/hy/2026-12-01/detail-inkarhhk9711077.shtml",
+     "title": "理想汽车11月交付45250辆 26款理想i6首月交付突破20000辆",
+     "published_at": "2026-12-01T14:24:59+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "理想汽车2026年11月交付45250辆，历史累计交付1907926辆。11月，新一代理想MEGA交付继续超3000台，创月交付历史新高。",
+   "comment": "MEGA月交付创新高，理想纯电产品线逐步站稳。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-01T14:24:59+08:00",
+   "fetched_at_iso": "2026-12-02T08:42:33+08:00"
+  },
+  {
+   "id": "7629ec3293",
+   "title": "鸿蒙智行11月交付38343台 累计交付163万台",
+   "url": "https://auto.sina.com.cn/news/2026-12-01/detail-inkarhhk9711240.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-01T14:25:11+08:00",
+   "fetched_at": "2026-12-02T08:42:33+08:00",
+   "summary_raw": "",
+   "cover": "",
+   "tags": [
+    "销量"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-12-01/detail-inkarhhk9711240.shtml",
+     "title": "鸿蒙智行11月交付38343台 累计交付163万台",
+     "published_at": "2026-12-01T14:25:11+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "鸿蒙智行11月交付38343台，累计交付163万台。",
+   "comment": "单月交付稳在3.8万台级，累计规模持续扩大。",
+   "summary_kind": "ai",
+   "summary_dup": true,
+   "published_at_iso": "2026-12-01T14:25:11+08:00",
+   "fetched_at_iso": "2026-12-02T08:42:33+08:00"
+  },
+  {
+   "id": "817c9f82d8",
+   "title": "第三届致敬奋斗者大会 上汽通用五菱多举措助力奋斗者",
+   "url": "https://auto.sina.com.cn/news/2026-12-02/detail-inkauaaw6808539.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-02T20:41:32+08:00",
+   "fetched_at": "2026-12-03T09:01:45+08:00",
+   "summary_raw": "12 月 1 日，广西柳州，上汽通用五菱品牌发布中心。上汽通用五菱携手央视新闻举办第三届致敬奋斗者大会正式启幕",
+   "cover": "",
+   "tags": [
+    "新能源"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-12-02/detail-inkauaaw6808539.shtml",
+     "title": "第三届致敬奋斗者大会 上汽通用五菱多举措助力奋斗者",
+     "published_at": "2026-12-02T20:41:32+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "12月1日，上汽通用五菱在广西柳州品牌发布中心携手央视新闻举办第三届致敬奋斗者大会，以多举措助力奋斗者。",
+   "comment": "以奋斗者叙事强化品牌温度，贴近基层用户。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-02T20:41:32+08:00",
+   "fetched_at_iso": "2026-12-03T09:01:45+08:00"
+  },
+  {
+   "id": "16528a9aec",
+   "title": "2026广州车展：告别参数内卷 先拿体验说话",
+   "url": "https://auto.sina.com.cn/news/2026-12-02/detail-inkauaaw6771465.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-02T19:32:33+08:00",
+   "fetched_at": "2026-12-03T09:01:45+08:00",
+   "summary_raw": "作为国内三大汽车展览会之一，广州车展被视为年度收官之作，素有“下一年车市风向标”之称，吸引了全球众多主流车企。2026广州车展的参展阵容依然强大，1106台展车，115台首发新车，新能源车占比63.9%。 不过在展馆转下来会发现，这次豪华品牌的缺席名单比往年更长，头部新势力里也只有两家带来了常规迭代车型，没有重磅首发。这背后不是谁退场了，而是整车利润被压得太薄，车企们不得不重新思考宣传成本。 这个错位，本身就是2026年中国汽车市场最真实的写照：规模还在，愿意为声量花钱的面孔却在减少。所以，广州车展不再是一张谁嗓门大谁赢的传声筒，它更像一面照出行业真实体温的镜子：热闹缩水了，但较量还在进行中。",
+   "cover": "",
+   "tags": [
+    "新车",
+    "新能源"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-12-02/detail-inkauaaw6771465.shtml",
+     "title": "2026广州车展：告别参数内卷 先拿体验说话",
+     "published_at": "2026-12-02T19:32:33+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "2026广州车展有1106台展车、115台首发新车，新能源车占比63.9%。豪华品牌缺席名单比往年更长，头部新势力仅两家带来常规迭代车型，无重磅首发。整车利润被压薄，车企重新思考宣传成本，车展热闹缩水但较量仍在进行。",
+   "comment": "利润压力下声量收缩，车展折射行业理性回归。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-02T19:32:33+08:00",
+   "fetched_at_iso": "2026-12-03T09:01:45+08:00"
+  },
+  {
+   "id": "cc6d8ab46b",
+   "title": "冯彪：不装/不玩套路 用长期主义为红旗天工打底",
+   "url": "https://auto.sina.com.cn/news/hy/2026-12-02/detail-inkatvvi0938711.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-02T18:25:29+08:00",
+   "fetched_at": "2026-12-03T09:01:45+08:00",
+   "summary_raw": "本次广州车展上，红旗展台伴手礼是一支东北人参，在满场车模、咖啡、帆布袋中显得格格不入。被问及“不怕被说土吗”，红旗天工事业部总",
+   "cover": "",
+   "tags": [
+    "新车"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/hy/2026-12-02/detail-inkatvvi0938711.shtml",
+     "title": "冯彪：不装/不玩套路 用长期主义为红旗天工打底",
+     "published_at": "2026-12-02T18:25:29+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "广州车展上红旗展台伴手礼是一支东北人参，在满场车模、咖啡、帆布袋中显得格格不入。被问及不怕被说土吗，红旗天工事业部总（原文截断）。",
+   "comment": "反套路营销凸显红旗天工务实定位，但效果待观察。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-02T18:25:29+08:00",
+   "fetched_at_iso": "2026-12-03T09:01:45+08:00"
+  },
+  {
+   "id": "a34f358d59",
+   "title": "长城汽车11月销售136084辆 同比增长2.15%",
+   "url": "https://auto.sina.com.cn/news/hy/2026-12-02/detail-inkatexn9415450.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-02T11:17:45+08:00",
+   "fetched_at": "2026-12-03T09:01:45+08:00",
+   "summary_raw": "长城汽车公布11月销量成绩：11月销售136084辆，同比增长2.15% ，海外销量同比增长 24.11%、新能源车型销量同步增长35.22%",
+   "cover": "",
+   "tags": [
+    "销量",
+    "出海",
+    "新能源"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/hy/2026-12-02/detail-inkatexn9415450.shtml",
+     "title": "长城汽车11月销售136084辆 同比增长2.15%",
+     "published_at": "2026-12-02T11:17:45+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "长城汽车公布11月销量成绩：11月销售136084辆，同比增长2.15%，海外销量同比增长24.11%，新能源车型销量同步增长35.22%。",
+   "comment": "海外与新能源增速远高于整体，结构转型持续推进。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-02T11:17:45+08:00",
+   "fetched_at_iso": "2026-12-03T09:01:45+08:00"
+  },
+  {
+   "id": "75f7ed07dc",
+   "title": "奇瑞集团11月销售汽车27.5万辆 新能源年内累销超110万",
+   "url": "https://auto.sina.com.cn/news/2026-12-02/detail-inkasyrp2704004.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-02T10:10:10+08:00",
+   "fetched_at": "2026-12-03T09:01:45+08:00",
+   "summary_raw": "奇瑞集团发布11月销量快报：集团销售汽车274，851辆，同比增长0.8%。其中，出口183，599辆，同比增长34.3%；新能源销售130，267辆，同比增长11.5%，连续八个月新能源单月突破10万辆。 1-11月，奇瑞集团累计销售汽车2，778，574辆，同比增长8.5%；累计出口1，936，365辆，同比增长61.4%，年内累计出口即将突破200万辆，继续领跑中国汽车出口；新能源累计销量1，130，684辆，同比增长38.8%，成为 新能源“年销百万俱乐部”成员 。截至11月底，奇瑞集团全球累计汽车用户突破2130万，其中海外用户超778万。 新能源是奇瑞增长最强劲的引擎。",
+   "cover": "",
+   "tags": [
+    "销量",
+    "出海",
+    "新能源"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-12-02/detail-inkasyrp2704004.shtml",
+     "title": "奇瑞集团11月销售汽车27.5万辆 新能源年内累销超110万",
+     "published_at": "2026-12-02T10:10:10+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "奇瑞集团11月销售汽车274851辆，同比增长0.8%；出口183599辆，同比增长34.3%；新能源销售130267辆，同比增长11.5%，连续八个月新能源单月突破10万辆。1-11月累计销售2778574辆，同比增长8.5%；",
+   "comment": "出口与新能源双引擎驱动，奇瑞全球化优势持续放大。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-02T10:10:10+08:00",
+   "fetched_at_iso": "2026-12-03T09:01:45+08:00"
+  },
+  {
+   "id": "0788035c16",
+   "title": "蔚来发布三季度财报 净利润8.4亿元",
+   "url": "https://auto.sina.com.cn/news/2026-12-01/detail-inkarsvy7395011.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-01T19:00:50+08:00",
+   "fetched_at": "2026-12-02T08:42:33+08:00",
+   "summary_raw": "12月1日， 蔚来 发布2026年三季度财报。三季度实现经营利润1.2亿元，净利润8.4亿元，创历史新高，连续四个季度盈利。 三季度总营收339.6亿元，同比增长55.8%。毛利总额58.5亿元，同比增长93.6%。三季度公司综合毛利率17.2%，同比增长3.3个百分点，整车毛利率17.2%，同比增长2.5个百分点，其他销售毛利率17.9%，同比增长10.1个百分点。服务及社区业务盈利能力持续增长，单季收入持续突破30亿。 前三季度总营收916.2亿元，同比增长73.4%。前三季度毛利总额166.2亿元，同比增长184.5%。",
+   "cover": "",
+   "tags": [
+    "财报"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-12-01/detail-inkarsvy7395011.shtml",
+     "title": "蔚来发布三季度财报 净利润8.4亿元",
+     "published_at": "2026-12-01T19:00:50+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "蔚来发布2026年三季度财报，净利润8.4亿元创历史新高，连续四个季度盈利。三季度总营收339.6亿元，同比增长55.8%；综合毛利率17.2%，同比增长3.3个百分点。",
+   "comment": "连续四季盈利，蔚来经营质量改善信号明确。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-01T19:00:50+08:00",
+   "fetched_at_iso": "2026-12-02T08:42:33+08:00"
+  },
+  {
+   "id": "f4c39b892a",
+   "title": "价格不再是唯一入口 汽车传播的胜负回到内容结构",
+   "url": "https://auto.sina.com.cn/news/2026-12-01/detail-inkarnqa7419582.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-01T16:32:18+08:00",
+   "fetched_at": "2026-12-02T08:42:33+08:00",
+   "summary_raw": "“讲的人越来越多，被听见越来越难。”11月25日，2026微博平台汽车内容生态私享会在广州举行，这句开场白几乎道尽了当下汽车营销的处境。 与往年先复盘大盘不同，今年的开场先抛出两个日常瞬间：一款新车要上市，参数、配置、卖点全部备齐，内容发出去评论区很热闹，真正被记住的车却不多；打开AI问“这个价位该买什么车”，它给出很多名字，很可能没有你的答案。 两个瞬间背后是三重变化。场子变了，热点不再由平台分配，而是由人聚起来；供给变了，内容不再是稀缺品，注意力才是；入口变了，用户过去先看内容再形成判断，现在先拿到答案再回头验证，AI把搜索—比较—决策压成了一句话。",
+   "cover": "",
+   "tags": [
+    "技术"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-12-01/detail-inkarnqa7419582.shtml",
+     "title": "价格不再是唯一入口 汽车传播的胜负回到内容结构",
+     "published_at": "2026-12-01T16:32:18+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "11月25日，2026微博平台汽车内容生态私享会在广州举行。与会者指出，汽车传播面临场子、供给、入口三重变化：热点由人聚起，注意力成为稀缺品，AI将搜索、比较、决策压缩成一句话。",
+   "comment": "传播入口被AI重构，车企内容策略需重新校准。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-01T16:32:18+08:00",
+   "fetched_at_iso": "2026-12-02T08:42:33+08:00"
+  },
+  {
+   "id": "cb771e132e",
+   "title": "车市扫描(2026年11月16日-11月22日)",
+   "url": "https://www.cada.cn/Trends/info_91_10603.html",
+   "source": "中国汽车流通协会",
+   "sources": [
+    "中国汽车流通协会"
+   ],
+   "published_at": "2026-12-01T15:36:53+08:00",
+   "fetched_at": "2026-12-02T08:42:33+08:00",
+   "summary_raw": "1.本周车市概述 乘用车： 11月1-22日，全国乘用车市场零售98.4万辆，同比去年11月同期下降25%，较上月同期下降1%，今年以来累计零售1,596.2万辆，同比下降22%。11月1-22日,全国乘用车厂商批发126.0万辆，同比去年11月同期下降21%，较上月同期增长9%，今年以来累计批发2,363万辆，同比下降7%。",
+   "cover": "",
+   "tags": [
+    "销量"
+   ],
+   "links": [
+    {
+     "source": "中国汽车流通协会",
+     "url": "https://www.cada.cn/Trends/info_91_10603.html",
+     "title": "车市扫描(2026年11月16日-11月22日)",
+     "published_at": "2026-12-01T15:36:53+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "11月1-22日，全国乘用车市场零售98.4万辆，同比去年11月同期下降25%，较上月同期下降1%；今年以来累计零售1596.2万辆，同比下降22%。同期厂商批发126.0万辆，同比下降21%。",
+   "comment": "零售同比大幅下滑，年末车市整体承压明显。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-01T15:36:53+08:00",
+   "fetched_at_iso": "2026-12-02T08:42:33+08:00"
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "d1ev",
+   "label": "第一电动网",
+   "status": "error",
+   "count": 0,
+   "error": "RuntimeError: 第一电动网所有栏目都抓取失败：/news: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/shichang: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/shichang'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/qiye: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/qiye'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/wangzhan/wangzhan/pipeline/fetch.py\", line 31, in run\n    raw = module.fetch(limit=30) or []\n          ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/wangzhan/wangzhan/sources/d1ev.py\", line 98, in fetch\n    raise RuntimeError(\"第一电动网所有栏目都抓取失败：\" + \"; \".join(errors[:3]))\nRuntimeError: 第一电动网所有栏目都抓取失败：/news: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/shichang: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/shichang'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/qiye: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/qiye'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n"
+  },
+  {
+   "source_id": "sina",
+   "label": "新浪汽车",
+   "status": "ok",
+   "count": 15,
+   "error": ""
+  },
+  {
+   "source_id": "cada",
+   "label": "中国汽车流通协会",
+   "status": "ok",
+   "count": 30,
+   "error": ""
+  }
+ ],
+ "stats": {
+  "events": 15,
+  "multi_source": 0,
+  "llm": true
+ }
+}
