@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T07:46:37.210828+08:00",
+ "overview": "今日新闻聚焦于总台2026《鸿蒙星光盛典》的举办，该活动由中央广播电视总台与广东省人民政府联合主办，在深圳直播，展现鸿蒙生态的蓬勃发展和中国科技的璀璨未来，体现了国家战略引领下各方力量的汇聚。",
+ "events": [
+  {
+   "id": "668c0419de",
+   "title": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
+   "url": "https://auto.sina.com.cn/news/2026-12-06/detail-inkcefkr7722861.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-06T10:52:00+08:00",
+   "fetched_at": "2026-12-07T07:46:37+08:00",
+   "summary_raw": "“让我们的笑容充满着青春的骄傲，让我们期待明天会更好……”当《明天会更好》的旋律在“奇迹之城”深圳的夜空响起，当舞台上下、屏幕内外亿万人的歌声汇聚成一股暖流，12月5日的这个夜晚，为“在一起，向未来”写下了一个温暖的注脚。 “十五五”开局之年，由中央广播电视总台与广东省人民政府联合主办，深圳市人民政府、央视频、总台广东总站共同承办的2026《鸿蒙星光盛典》重磅直播。在灯球点亮的璀璨夜色中，在歌声与光影交织中，这场盛典让大家看见鸿蒙“黑土地”的蓬勃生态，看见科技与艺术的双向奔赴，也看见中国科技的璀璨未来。 这份突破，是国家战略引领下各方力量的汇聚，也是生态伙伴、开发者和亿万用户的共同奔赴。",
+   "cover": "",
+   "tags": [
+    "技术",
+    "新能源"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-12-06/detail-inkcefkr7722861.shtml",
+     "title": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
+     "published_at": "2026-12-06T10:52:00+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "12月5日，由中央广播电视总台与广东省人民政府联合主办，深圳市人民政府、央视频、总台广东总站共同承办的2026《鸿蒙星光盛典》在深圳直播。盛典以“在一起，向未来”为主题，通过歌声与光影展现鸿蒙“黑土地”的蓬勃生态，以及科技与艺术的双向奔赴…",
+   "comment": "盛典彰显鸿蒙生态凝聚力，科技与艺术融合助推中国创新。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-06T10:52:00+08:00",
+   "fetched_at_iso": "2026-12-07T07:46:37+08:00"
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "d1ev",
+   "label": "第一电动网",
+   "status": "error",
+   "count": 0,
+   "error": "RuntimeError: 第一电动网所有栏目都抓取失败：/news: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/shichang: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/shichang'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/qiye: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/qiye'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/wangzhan/wangzhan/pipeline/fetch.py\", line 31, in run\n    raw = module.fetch(limit=30) or []\n          ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/wangzhan/wangzhan/sources/d1ev.py\", line 98, in fetch\n    raise RuntimeError(\"第一电动网所有栏目都抓取失败：\" + \"; \".join(errors[:3]))\nRuntimeError: 第一电动网所有栏目都抓取失败：/news: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/shichang: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/shichang'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/qiye: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/qiye'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n"
+  },
+  {
+   "source_id": "sina",
+   "label": "新浪汽车",
+   "status": "ok",
+   "count": 15,
+   "error": ""
+  },
+  {
+   "source_id": "cada",
+   "label": "中国汽车流通协会",
+   "status": "ok",
+   "count": 30,
+   "error": ""
+  }
+ ],
+ "stats": {
+  "events": 1,
+  "multi_source": 0,
+  "llm": true
+ }
+}
