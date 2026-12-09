@@ -5,8 +5,18 @@
   <link>https://zxcvb-cmy.github.io/wangzhan/</link>
   <description>最近 48 小时的中国汽车行业事件（每天一条，聚合当天事件）</description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 08 Dec 2026 07:10:00 +0800</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 07:10:00 +0800</lastBuildDate>
   <docs>https://www.rssboard.org/rss-specification</docs>
+  <item>
+    <title>12 月 9 日 · 汽车行业 3 条事件</title>
+    <link>https://zxcvb-cmy.github.io/wangzhan/2026-12-09/</link>
+    <guid isPermaLink="true">https://zxcvb-cmy.github.io/wangzhan/2026-12-09/</guid>
+    <pubDate>Wed, 09 Dec 2026 07:00:00 +0800</pubDate>
+    <description>共收录 3 条事件，集中在销量 3 条、新能源 1 条、出海 1 条。最受关注的是：2026年10月份全国新能源乘用车市场深度分析报告。
+· 2026年10月份全国新能源乘用车市场深度分析报告（中国汽车流通协会）
+· 2026年10月份全国乘用车市场深度分析报告（中国汽车流通协会）
+· 2026年11月份全国乘用车市场分析（中国汽车流通协会）</description>
+  </item>
   <item>
     <title>12 月 8 日 · 汽车行业 4 条事件</title>
     <link>https://zxcvb-cmy.github.io/wangzhan/2026-12-08/</link>
@@ -306,15 +316,6 @@
 · 东风标致2027款408正式上市（第一电动网）
 · 2026款小鹏G9L新车商品性评价（第一电动网）
 · 法雷奥与英伟达合作开发车载高性能计算平台（第一电动网）</description>
-  </item>
-  <item>
-    <title>11 月 9 日 · 汽车行业 2 条事件</title>
-    <link>https://zxcvb-cmy.github.io/wangzhan/2026-11-09/</link>
-    <guid isPermaLink="true">https://zxcvb-cmy.github.io/wangzhan/2026-11-09/</guid>
-    <pubDate>Mon, 09 Nov 2026 07:00:00 +0800</pubDate>
-    <description>共收录 2 条事件，集中在销量 1 条、电池 1 条、商用车 1 条。最受关注的是：车市扫描(2026年10月26日-10月31日)。
-· 车市扫描(2026年10月26日-10月31日)（中国汽车流通协会）
-· 125台公交车退役电池卖了300万元：溢价超119%（第一电动网）</description>
   </item>
 </channel>
 </rss>
