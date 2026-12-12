@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T20:16:55.449614+08:00",
+ "overview": "岚图汽车在港交所公告董事长调整，卢放辞任、蒋焘接任，生效时间为2026年12月11日。",
+ "events": [
+  {
+   "id": "0be1e50d76",
+   "title": "岚图汽车港交所公告 蒋焘出任岚图汽车董事长",
+   "url": "https://auto.sina.com.cn/news/2026-12-11/detail-inkcuspa5845302.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-11T22:58:00+08:00",
+   "fetched_at": "2026-12-12T20:16:55+08:00",
+   "summary_raw": "12月11日晚间消息：岚图汽车在港交所公告，因工作安排调整，卢放已辞任公司董事长、执行董事等职务，自2026年12月11日起生效。经董事会审议通过，执行董事蒋焘获选举为董事会董事长，自2026年12月11日生效。",
+   "cover": "",
+   "tags": [
+    "政策"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-12-11/detail-inkcuspa5845302.shtml",
+     "title": "岚图汽车港交所公告 蒋焘出任岚图汽车董事长",
+     "published_at": "2026-12-11T22:58:00+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "岚图汽车在港交所公告，因工作安排调整，卢放已辞任公司董事长、执行董事等职务，自2026年12月11日起生效；经董事会审议通过，执行董事蒋焘获选举为董事会董事长，同日生效。",
+   "comment": "高层更替落地，岚图后续战略与执行节奏值得关注。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-11T22:58:00+08:00",
+   "fetched_at_iso": "2026-12-12T20:16:55+08:00"
+  },
+  {
+   "id": "bfb32b8f36",
+   "title": "奇瑞瑞享生活发布生态战略 推动“人·车·家”全场景融合",
+   "url": "https://auto.sina.com.cn/news/2026-12-11/detail-inkcunfm6242593.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-11T19:37:40+08:00",
+   "fetched_at": "2026-12-11T19:59:08+08:00",
+   "summary_raw": "12月11日，奇瑞瑞享生活第四届生态伙伴大会举行。本届大会以“人·车·家”全链条智慧生态圈为核心，围绕智慧车家、潮流改装、用户共",
+   "cover": "",
+   "tags": [
+    "技术",
+    "新车"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-12-11/detail-inkcunfm6242593.shtml",
+     "title": "奇瑞瑞享生活发布生态战略 推动“人·车·家”全场景融合",
+     "published_at": "2026-12-11T19:37:40+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "12月11日，奇瑞瑞享生活第四届生态伙伴大会举行。本届大会以“人·车·家”全链条智慧生态圈为核心，围绕智慧车家、潮流改装、用户共创等方向展开，推动全场景融合的生态战略落地。",
+   "comment": "车企生态战从车延伸到家庭场景，考验落地与用户黏性。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-11T19:37:40+08:00",
+   "fetched_at_iso": "2026-12-11T19:59:08+08:00"
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "d1ev",
+   "label": "第一电动网",
+   "status": "error",
+   "count": 0,
+   "error": "RuntimeError: 第一电动网所有栏目都抓取失败：/news: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/shichang: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/shichang'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/qiye: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/qiye'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/wangzhan/wangzhan/pipeline/fetch.py\", line 31, in run\n    raw = module.fetch(limit=30) or []\n          ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/wangzhan/wangzhan/sources/d1ev.py\", line 98, in fetch\n    raise RuntimeError(\"第一电动网所有栏目都抓取失败：\" + \"; \".join(errors[:3]))\nRuntimeError: 第一电动网所有栏目都抓取失败：/news: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/shichang: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/shichang'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/qiye: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/qiye'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n"
+  },
+  {
+   "source_id": "sina",
+   "label": "新浪汽车",
+   "status": "ok",
+   "count": 15,
+   "error": ""
+  },
+  {
+   "source_id": "cada",
+   "label": "中国汽车流通协会",
+   "status": "ok",
+   "count": 30,
+   "error": ""
+  }
+ ],
+ "stats": {
+  "events": 2,
+  "multi_source": 0,
+  "llm": true
+ }
+}
