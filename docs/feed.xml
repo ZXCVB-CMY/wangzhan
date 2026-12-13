@@ -5,8 +5,17 @@
   <link>https://zxcvb-cmy.github.io/wangzhan/</link>
   <description>最近 48 小时的中国汽车行业事件（每天一条，聚合当天事件）</description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 12 Dec 2026 07:10:00 +0800</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 07:10:00 +0800</lastBuildDate>
   <docs>https://www.rssboard.org/rss-specification</docs>
+  <item>
+    <title>12 月 13 日 · 汽车行业 2 条事件</title>
+    <link>https://zxcvb-cmy.github.io/wangzhan/2026-12-13/</link>
+    <guid isPermaLink="true">https://zxcvb-cmy.github.io/wangzhan/2026-12-13/</guid>
+    <pubDate>Sun, 13 Dec 2026 07:00:00 +0800</pubDate>
+    <description>共收录 2 条事件，集中在政策 1 条、技术 1 条、新车 1 条。最受关注的是：岚图汽车港交所公告 蒋焘出任岚图汽车董事长。
+· 岚图汽车港交所公告 蒋焘出任岚图汽车董事长（新浪汽车）
+· 奇瑞瑞享生活发布生态战略 推动“人·车·家”全场景融合（新浪汽车）</description>
+  </item>
   <item>
     <title>12 月 12 日 · 汽车行业 2 条事件</title>
     <link>https://zxcvb-cmy.github.io/wangzhan/2026-12-12/</link>
@@ -296,18 +305,6 @@
 · 日产下调全球销量预期：中国市场已成沉重包袱，销量或将创23年新低（第一电动网）
 · 新能源矩阵扩充，NISMO正式引入 NISSAN DAY开启品牌进阶（新浪汽车）
 · 奥迪中国双高管架构落地：张俊任总裁、穆鸿远任COO（新浪汽车）</description>
-  </item>
-  <item>
-    <title>11 月 13 日 · 汽车行业 15 条事件</title>
-    <link>https://zxcvb-cmy.github.io/wangzhan/2026-11-13/</link>
-    <guid isPermaLink="true">https://zxcvb-cmy.github.io/wangzhan/2026-11-13/</guid>
-    <pubDate>Fri, 13 Nov 2026 07:00:00 +0800</pubDate>
-    <description>大众在华新能源销量创历史新高，比亚迪大汉首月登顶，蔚来ES9完成4万台交付，显示部分车企复苏；但日产下调全球销量预期，德国车企加快收缩在华业务，凸显中国市场压力与分化。
-· 大众中国新能源车型月销量创历史新高，显现复苏信号（第一电动网）
-· 蔚来ES9完成第40000台新车交付（新浪汽车）
-· 日产下调全球销量预期：中国市场已成沉重包袱，销量或将创23年新低（第一电动网）
-· 奥迪中国双高管架构落地：张俊任总裁、穆鸿远任COO（新浪汽车）
-· Skyworks 推出可扩展多核音频 DSP 系列 适用于从入门级到高端车型的各类汽车平台（第一电动网）</description>
   </item>
 </channel>
 </rss>
