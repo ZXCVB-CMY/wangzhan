@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T10:07:08.607117+08:00",
+ "overview": "共收录 2 条事件，集中在出海 1 条、新车 1 条、技术 1 条。最受关注的是：岚图梦想家9登陆香港：以体系出海叩开全球右舵市场大门。",
+ "events": [
+  {
+   "id": "a1ea1007e8",
+   "title": "岚图梦想家9登陆香港：以体系出海叩开全球右舵市场大门",
+   "url": "https://auto.sina.com.cn/news/2026-12-16/detail-inkeivwn1266368.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-16T22:17:05+08:00",
+   "fetched_at": "2026-12-17T11:10:44+08:00",
+   "summary_raw": "12 月 15 日，岚图梦想家 9 右舵版于香港故宫文化博物馆正式上市，PRESTIGE 版售价 109.9 万港元，PRESTIGE LIMITED EDITION 版售价 139.9 万港元。发布会结束后，岚图汽车科技股份有限公司董事长、党委书记、总经理蒋焘，岚图汽车 CBO、销售公司总经理邵明峰，在香港接受了媒体群访，围绕香港市场战略定位、海外拓展节奏、产品竞争逻辑、品牌主张、出海挑战与体系化布局等话题分享了看法。",
+   "cover": "",
+   "tags": [
+    "出海",
+    "新车"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-12-16/detail-inkeivwn1266368.shtml",
+     "title": "岚图梦想家9登陆香港：以体系出海叩开全球右舵市场大门",
+     "published_at": "2026-12-16T22:17:05+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "12月15日，岚图梦想家9右舵版在香港故宫文化博物馆上市，PRESTIGE版售价109.9万港元，PRESTIGE LIMITED EDITION版售价139.9万港元。",
+   "comment": "右舵市场是出海硬门槛，香港首站能否跑通体系化打法值得观察。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-16T22:17:05+08:00",
+   "fetched_at_iso": "2026-12-17T11:10:44+08:00"
+  },
+  {
+   "id": "bb6905993d",
+   "title": "东风奕派与火山引擎签署战略合作协议 “AI+新造车”模式落地",
+   "url": "https://auto.sina.com.cn/news/2026-12-16/detail-inkeirqq1200759.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-16T17:56:14+08:00",
+   "fetched_at": "2026-12-16T18:09:58+08:00",
+   "summary_raw": "12月16日，2026火山引擎FORCE原动力大会在上海开幕。会上，东风奕派与火山引擎正式签署战略合作协议，双方将围绕智能网联汽车联合研发、AI技术应用、营销推广、全场景算力及数据支撑五大领域展开合作。东风奕派将升级“全球潮流智享科技”的品牌定位，并与火山引擎共同推进“AI+新造车模式”。",
+   "cover": "",
+   "tags": [
+    "技术",
+    "智驾",
+    "新能源"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-12-16/detail-inkeirqq1200759.shtml",
+     "title": "东风奕派与火山引擎签署战略合作协议 “AI+新造车”模式落地",
+     "published_at": "2026-12-16T17:56:14+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "12月16日，2026火山引擎FORCE原动力大会在上海开幕，东风奕派与火山引擎正式签署战略合作协议。双方将在智能网联汽车联合研发、AI技术应用、营销推广、全场景算力及数据支撑五大领域展开合作。",
+   "comment": "车企与云厂商深度绑定，AI正从工具变成造车底座。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-16T17:56:14+08:00",
+   "fetched_at_iso": "2026-12-16T18:09:58+08:00"
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "d1ev",
+   "label": "第一电动网",
+   "status": "error",
+   "count": 0,
+   "error": "RuntimeError: 第一电动网所有栏目都抓取失败：/news: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/shichang: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/shichang'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/qiye: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/qiye'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/wangzhan/wangzhan/pipeline/fetch.py\", line 31, in run\n    raw = module.fetch(limit=30) or []\n          ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/wangzhan/wangzhan/sources/d1ev.py\", line 98, in fetch\n    raise RuntimeError(\"第一电动网所有栏目都抓取失败：\" + \"; \".join(errors[:3]))\nRuntimeError: 第一电动网所有栏目都抓取失败：/news: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/shichang: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/shichang'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/qiye: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/qiye'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n"
+  },
+  {
+   "source_id": "sina",
+   "label": "新浪汽车",
+   "status": "ok",
+   "count": 15,
+   "error": ""
+  },
+  {
+   "source_id": "cada",
+   "label": "中国汽车流通协会",
+   "status": "ok",
+   "count": 30,
+   "error": ""
+  }
+ ],
+ "stats": {
+  "events": 2,
+  "multi_source": 0,
+  "llm": true
+ }
+}
