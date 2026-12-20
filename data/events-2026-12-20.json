@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T09:49:02.014517+08:00",
+ "overview": "东风本田董事会由前岚图董事长卢放主持，人事调整成为今日主线；材料仅此一条，合资车企高层变动的影响尚待观察。",
+ "events": [
+  {
+   "id": "97b53d459d",
+   "title": "前岚图汽车董事长卢放履新东风本田董事长",
+   "url": "https://auto.sina.com.cn/news/hy/2026-12-19/detail-inkeshtf0759892.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-19T16:33:52+08:00",
+   "fetched_at": "2026-12-20T09:49:02+08:00",
+   "summary_raw": "12月18日，东风本田在武汉召开六届八次董事会、一届六次股东会及销售公司二届六次董事会，卢放以董事长身份主持会议",
+   "cover": "",
+   "tags": [
+    "商用车"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/hy/2026-12-19/detail-inkeshtf0759892.shtml",
+     "title": "前岚图汽车董事长卢放履新东风本田董事长",
+     "published_at": "2026-12-19T16:33:52+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "12月18日，东风本田在武汉召开六届八次董事会、一届六次股东会及销售公司二届六次董事会，前岚图汽车董事长卢放以董事长身份主持会议。",
+   "comment": "岚图旧将转任合资公司一把手，东风体系人事调整值得关注。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-19T16:33:52+08:00",
+   "fetched_at_iso": "2026-12-20T09:49:02+08:00"
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "d1ev",
+   "label": "第一电动网",
+   "status": "error",
+   "count": 0,
+   "error": "RuntimeError: 第一电动网所有栏目都抓取失败：/news: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/shichang: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/shichang'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/qiye: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/qiye'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/wangzhan/wangzhan/pipeline/fetch.py\", line 31, in run\n    raw = module.fetch(limit=30) or []\n          ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/wangzhan/wangzhan/sources/d1ev.py\", line 98, in fetch\n    raise RuntimeError(\"第一电动网所有栏目都抓取失败：\" + \"; \".join(errors[:3]))\nRuntimeError: 第一电动网所有栏目都抓取失败：/news: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/shichang: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/shichang'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/qiye: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/qiye'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n"
+  },
+  {
+   "source_id": "sina",
+   "label": "新浪汽车",
+   "status": "ok",
+   "count": 15,
+   "error": ""
+  },
+  {
+   "source_id": "cada",
+   "label": "中国汽车流通协会",
+   "status": "ok",
+   "count": 30,
+   "error": ""
+  }
+ ],
+ "stats": {
+  "events": 1,
+  "multi_source": 0,
+  "llm": true
+ }
+}
