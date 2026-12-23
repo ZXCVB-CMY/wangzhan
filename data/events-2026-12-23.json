@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T11:15:56.504895+08:00",
+ "overview": "共收录 2 条事件，集中在技术 2 条、智驾 1 条、新车 1 条。最受关注的是：小鹏Robotaxi正式面向公众开放 用户可通过小程序体验。",
+ "events": [
+  {
+   "id": "a05710cf72",
+   "title": "小鹏Robotaxi正式面向公众开放 用户可通过小程序体验",
+   "url": "https://auto.sina.com.cn/news/2026-12-22/detail-inkeypit7220135.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-22T10:47:58+08:00",
+   "fetched_at": "2026-12-22T11:50:41+08:00",
+   "summary_raw": "12月22日，小鹏集团旗下Robotaxi服务“小鹏悠游”（XPENG YOYO）正式对社会公众开放，用户打开“小鹏YOYO自动驾驶”微信小程序即可体验。从技术验证到公众开放，稳步推进Robotaxi技术规模化应用探索。",
+   "cover": "",
+   "tags": [
+    "智驾",
+    "技术"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-12-22/detail-inkeypit7220135.shtml",
+     "title": "小鹏Robotaxi正式面向公众开放 用户可通过小程序体验",
+     "published_at": "2026-12-22T10:47:58+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "12月22日，小鹏集团旗下Robotaxi服务“小鹏悠游”（XPENG YOYO）正式对社会公众开放，用户可通过“小鹏YOYO自动驾驶”微信小程序体验。该服务从技术验证阶段走向公众开放，稳步推进Robotaxi技术的规模化应用探索。",
+   "comment": "Robotaxi从技术验证走向公众可体验，商业化落地再进一步。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-22T10:47:58+08:00",
+   "fetched_at_iso": "2026-12-22T11:50:41+08:00"
+  },
+  {
+   "id": "87170233f1",
+   "title": "具身智能SUV如何改变汽车 AIVA这回想清楚了",
+   "url": "https://auto.sina.com.cn/news/2026-12-21/detail-inkewzhq8567249.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-21T19:01:54+08:00",
+   "fetched_at": "2026-12-22T11:50:41+08:00",
+   "summary_raw": "12月21日，AIVA生命进化日技术发布会在上海举行。发布会上， AIVA ME7试图回答的问题是——具身智能SUV将如何改变汽车。而舞台之外，车企核心团队分享的一些思考，或许比讲台上的内容更接近一家公司的本来面目——关于AIVA为什么造这台车，以及想把它带向何方。",
+   "cover": "",
+   "tags": [
+    "新车",
+    "技术"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-12-21/detail-inkewzhq8567249.shtml",
+     "title": "具身智能SUV如何改变汽车 AIVA这回想清楚了",
+     "published_at": "2026-12-21T19:01:54+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "12月21日，AIVA生命进化日技术发布会在上海举行，会上AIVA ME7试图回答具身智能SUV将如何改变汽车。舞台之外，车企核心团队分享了关于AIVA为何造这台车以及想把它带向何方的思考。",
+   "comment": "具身智能概念落地SUV，关键看团队思路能否转化为产品力。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-21T19:01:54+08:00",
+   "fetched_at_iso": "2026-12-22T11:50:41+08:00"
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "d1ev",
+   "label": "第一电动网",
+   "status": "error",
+   "count": 0,
+   "error": "RuntimeError: 第一电动网所有栏目都抓取失败：/news: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/shichang: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/shichang'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/qiye: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/qiye'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/wangzhan/wangzhan/pipeline/fetch.py\", line 31, in run\n    raw = module.fetch(limit=30) or []\n          ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/wangzhan/wangzhan/sources/d1ev.py\", line 98, in fetch\n    raise RuntimeError(\"第一电动网所有栏目都抓取失败：\" + \"; \".join(errors[:3]))\nRuntimeError: 第一电动网所有栏目都抓取失败：/news: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/shichang: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/shichang'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/qiye: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/qiye'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n"
+  },
+  {
+   "source_id": "sina",
+   "label": "新浪汽车",
+   "status": "ok",
+   "count": 15,
+   "error": ""
+  },
+  {
+   "source_id": "cada",
+   "label": "中国汽车流通协会",
+   "status": "ok",
+   "count": 30,
+   "error": ""
+  }
+ ],
+ "stats": {
+  "events": 2,
+  "multi_source": 0,
+  "llm": true
+ }
+}
