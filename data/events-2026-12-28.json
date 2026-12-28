@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T10:46:28.128767+08:00",
+ "overview": "比亚迪在合肥举行智能化发布会，由集团高级副总裁杨冬生为全年智能化进展定调，并宣布天神之眼C进化、承诺终身免费，看点在于智驾能力升级与免费承诺如何落地。",
+ "events": [
+  {
+   "id": "9b56ea1a75",
+   "title": "天神之眼C进化 承诺终身免费",
+   "url": "https://auto.sina.com.cn/news/2026-12-27/detail-inkfquex5085142.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-27T21:27:43+08:00",
+   "fetched_at": "2026-12-28T10:46:28+08:00",
+   "summary_raw": "12月27日晚，比亚迪在合肥赛车场举行智能化发布会。比亚迪集团高级副总裁、汽车新技术研究院院长杨冬生用一句话给这一年定位：上半年",
+   "cover": "",
+   "tags": [
+    "智驾",
+    "技术"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-12-27/detail-inkfquex5085142.shtml",
+     "title": "天神之眼C进化 承诺终身免费",
+     "published_at": "2026-12-27T21:27:43+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "12月27日晚，比亚迪在合肥赛车场举行智能化发布会。比亚迪集团高级副总裁、汽车新技术研究院院长杨冬生用一句话给这一年定位，并宣布天神之眼C进化、承诺终身免费。",
+   "comment": "智驾功能终身免费，或改变行业付费模式与竞争节奏。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-27T21:27:43+08:00",
+   "fetched_at_iso": "2026-12-28T10:46:28+08:00"
+  },
+  {
+   "id": "0d691fcce5",
+   "title": "比亚迪第3000座高速闪充站落成 占全国近一半的高速网络",
+   "url": "https://auto.sina.com.cn/news/2026-12-26/detail-inkfnkxz5779645.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-26T19:21:47+08:00",
+   "fetched_at": "2026-12-27T10:27:45+08:00",
+   "summary_raw": "12月26日，比亚迪第3000座闪充高速站在吉林省松原市查干湖服务区正式落成。这座高速闪充站的落成，绝对算是比亚迪在2026年的一次里程碑，同时又是一次全新挑战和服务的开始，毕竟高速服务区网络的覆盖，也是很多车企以及充电设备现在的兵家必争之地。",
+   "cover": "",
+   "tags": [
+    "基建",
+    "新能源"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-12-26/detail-inkfnkxz5779645.shtml",
+     "title": "比亚迪第3000座高速闪充站落成 占全国近一半的高速网络",
+     "published_at": "2026-12-26T19:21:47+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "12月26日，比亚迪第3000座闪充高速站在吉林省松原市查干湖服务区落成。该站被视为比亚迪2026年的里程碑，也标志着其高速服务区网络覆盖进入新阶段。报道指出，高速服务区网络覆盖已成为众多车企与充电设备企业的必争之地。",
+   "comment": "高速补能网络成车企必争之地，比亚迪先占近半份额。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-26T19:21:47+08:00",
+   "fetched_at_iso": "2026-12-27T10:27:45+08:00"
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "d1ev",
+   "label": "第一电动网",
+   "status": "error",
+   "count": 0,
+   "error": "RuntimeError: 第一电动网所有栏目都抓取失败：/news: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/shichang: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/shichang'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/qiye: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/qiye'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/wangzhan/wangzhan/pipeline/fetch.py\", line 31, in run\n    raw = module.fetch(limit=30) or []\n          ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/wangzhan/wangzhan/sources/d1ev.py\", line 98, in fetch\n    raise RuntimeError(\"第一电动网所有栏目都抓取失败：\" + \"; \".join(errors[:3]))\nRuntimeError: 第一电动网所有栏目都抓取失败：/news: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/shichang: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/shichang'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/qiye: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/qiye'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n"
+  },
+  {
+   "source_id": "sina",
+   "label": "新浪汽车",
+   "status": "ok",
+   "count": 15,
+   "error": ""
+  },
+  {
+   "source_id": "cada",
+   "label": "中国汽车流通协会",
+   "status": "ok",
+   "count": 30,
+   "error": ""
+  }
+ ],
+ "stats": {
+  "events": 2,
+  "multi_source": 0,
+  "llm": true
+ }
+}
