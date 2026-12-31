@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T11:38:21.460939+08:00",
+ "overview": "福耀联合高校与微电子企业把透明发光膜片复合进车窗天幕，切入座舱光影设计；福特中国则宣布新设总裁岗位，强化战略执行与合资协同，加速电气化转型。",
+ "events": [
+  {
+   "id": "fa7c545fe0",
+   "title": "从一场“流星雨”看福耀如何参与座舱设计",
+   "url": "https://auto.sina.com.cn/news/2026-12-30/detail-inkfxrrw9255459.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-30T22:07:01+08:00",
+   "fetched_at": "2026-12-31T11:38:21+08:00",
+   "summary_raw": "12月29日，福耀集团、福耀科技大学和福金微电子联合发布Chrolight·流光系列。这段迎宾演示里，车内外几处光影来自同一种技术。三方把微型发光单元做成透明膜片，再将膜片复合进全景天幕、侧窗和前后挡风玻璃。车顶的遮阳帘也有了能显示图案的版本。",
+   "cover": "",
+   "tags": [
+    "技术",
+    "新车"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-12-30/detail-inkfxrrw9255459.shtml",
+     "title": "从一场“流星雨”看福耀如何参与座舱设计",
+     "published_at": "2026-12-30T22:07:01+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "12月29日，福耀集团、福耀科技大学和福金微电子联合发布Chrolight·流光系列。迎宾演示中，车内外几处光影来自同一种技术：三方将微型发光单元做成透明膜片，再复合进全景天幕、侧窗和前后挡风玻璃；车顶遮阳帘也有能显示图案的版本。",
+   "comment": "玻璃厂跨界做光影，座舱差异化竞争正从屏幕转向玻璃。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-30T22:07:01+08:00",
+   "fetched_at_iso": "2026-12-31T11:38:21+08:00"
+  },
+  {
+   "id": "83c118c5af",
+   "title": "福特汽车中国高管人事调整 加速电气化转型",
+   "url": "https://auto.sina.com.cn/news/2026-12-30/detail-inkfxfah0821574.shtml",
+   "source": "新浪汽车",
+   "sources": [
+    "新浪汽车"
+   ],
+   "published_at": "2026-12-30T17:59:13+08:00",
+   "fetched_at": "2026-12-31T11:38:21+08:00",
+   "summary_raw": "日前，福特汽车（中国）有限公司宣布一系列中国领导团队任命，旨在强化中国市场的战略执行与业务协同，加速电气化转型，提升市场竞争力。2027年1月1日起，杨博将加入福特汽车，出任新设的福特中国总裁，直接向福特中国兼福特汽车国际市场集团总裁兼首席执行官吴胜波汇报。杨博将领导福特中国团队，聚焦福特中国战略的落地执行，加强合资企业之间的协同，提升业务运营效率，加速福特中国的业务战略转型。",
+   "cover": "",
+   "tags": [
+    "政策",
+    "新能源"
+   ],
+   "links": [
+    {
+     "source": "新浪汽车",
+     "url": "https://auto.sina.com.cn/news/2026-12-30/detail-inkfxfah0821574.shtml",
+     "title": "福特汽车中国高管人事调整 加速电气化转型",
+     "published_at": "2026-12-30T17:59:13+08:00"
+    }
+   ],
+   "multi_source": false,
+   "summary": "福特汽车（中国）有限公司宣布一系列中国领导团队任命，旨在强化中国市场战略执行与业务协同，加速电气化转型。2027年1月1日起，杨博将加入福特汽车，出任新设的福特中国总裁，直接向福特中国兼福特汽车国际市场集团总裁兼首席执行官吴胜波汇报…",
+   "comment": "新设总裁岗直指合资协同与转型落地，福特在华调整进入执行期。",
+   "summary_kind": "ai",
+   "summary_dup": false,
+   "published_at_iso": "2026-12-30T17:59:13+08:00",
+   "fetched_at_iso": "2026-12-31T11:38:21+08:00"
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "d1ev",
+   "label": "第一电动网",
+   "status": "error",
+   "count": 0,
+   "error": "RuntimeError: 第一电动网所有栏目都抓取失败：/news: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/shichang: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/shichang'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/qiye: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/qiye'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+   "trace": "Traceback (most recent call last):\n  File \"/home/runner/work/wangzhan/wangzhan/pipeline/fetch.py\", line 31, in run\n    raw = module.fetch(limit=30) or []\n          ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/wangzhan/wangzhan/sources/d1ev.py\", line 98, in fetch\n    raise RuntimeError(\"第一电动网所有栏目都抓取失败：\" + \"; \".join(errors[:3]))\nRuntimeError: 第一电动网所有栏目都抓取失败：/news: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/shichang: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/shichang'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404; /news/qiye: HTTPStatusError: Client error '404 Not Found' for url 'https://www.d1ev.com/news/qiye'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\n"
+  },
+  {
+   "source_id": "sina",
+   "label": "新浪汽车",
+   "status": "ok",
+   "count": 15,
+   "error": ""
+  },
+  {
+   "source_id": "cada",
+   "label": "中国汽车流通协会",
+   "status": "ok",
+   "count": 30,
+   "error": ""
+  }
+ ],
+ "stats": {
+  "events": 2,
+  "multi_source": 0,
+  "llm": true
+ }
+}
